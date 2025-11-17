@@ -1,0 +1,460 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2903DFED-BECB-4803-BCEF-A9319B0EF23B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>WindowsFormsApplication1</RootNamespace>
+    <AssemblyName>WindowsFormsApplication1</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Messaging" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddNewueser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddNewueser.Designer.cs">
+      <DependentUpon>AddNewueser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ATTEND2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ATTEND2.Designer.cs">
+      <DependentUpon>ATTEND2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AttenEmp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AttenEmp.Designer.cs">
+      <DependentUpon>AttenEmp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHANGEPWD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHANGEPWD.Designer.cs">
+      <DependentUpon>CHANGEPWD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="deleteFrom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="deleteFrom.Designer.cs">
+      <DependentUpon>deleteFrom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EMP-DETAILS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EMP-DETAILS.designer.cs">
+      <DependentUpon>EMP-DETAILS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmpAttendance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmpAttendance.Designer.cs">
+      <DependentUpon>EmpAttendance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EMP_PROFILE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EMP_PROFILE.Designer.cs">
+      <DependentUpon>EMP_PROFILE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FfrmLogincs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FfrmLogincs.Designer.cs">
+      <DependentUpon>FfrmLogincs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form14.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form14.Designer.cs">
+      <DependentUpon>Form14.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form3.Designer.cs">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HOME2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HOME2.Designer.cs">
+      <DependentUpon>HOME2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="home3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="home3.Designer.cs">
+      <DependentUpon>home3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HomePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HomePage.Designer.cs">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="print.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="print.Designer.cs">
+      <DependentUpon>print.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="REPORTEMP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTEMP.Designer.cs">
+      <DependentUpon>REPORTEMP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RuntimeTextTemplate1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RuntimeTextTemplate1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SalaryFrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SalaryFrm.Designer.cs">
+      <DependentUpon>SalaryFrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SalaryPart1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SalaryPart1.Designer.cs">
+      <DependentUpon>SalaryPart1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SALARYvIEW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SALARYvIEW.Designer.cs">
+      <DependentUpon>SALARYvIEW.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SALARY_CAL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SALARY_CAL.Designer.cs">
+      <DependentUpon>SALARY_CAL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SEND-MEG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SEND-MEG.Designer.cs">
+      <DependentUpon>SEND-MEG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SLIP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SLIP.Designer.cs">
+      <DependentUpon>SLIP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="user login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="user login.Designer.cs">
+      <DependentUpon>user login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USERHOME.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USERHOME.Designer.cs">
+      <DependentUpon>USERHOME.cs</DependentUpon>
+    </Compile>
+    <Compile Include="USERVIEW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="USERVIEW.Designer.cs">
+      <DependentUpon>USERVIEW.cs</DependentUpon>
+    </Compile>
+    <Compile Include="viewAttendance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="viewAttendance.Designer.cs">
+      <DependentUpon>viewAttendance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="viewEmp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="viewEmp.Designer.cs">
+      <DependentUpon>viewEmp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VIEWSALARY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VIEWSALARY.Designer.cs">
+      <DependentUpon>VIEWSALARY.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AddNewueser.resx">
+      <DependentUpon>AddNewueser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ATTEND2.resx">
+      <DependentUpon>ATTEND2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AttenEmp.resx">
+      <DependentUpon>AttenEmp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHANGEPWD.resx">
+      <DependentUpon>CHANGEPWD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="deleteFrom.resx">
+      <DependentUpon>deleteFrom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EMP-DETAILS.resx">
+      <DependentUpon>EMP-DETAILS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmpAttendance.resx">
+      <DependentUpon>EmpAttendance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EMP_PROFILE.resx">
+      <DependentUpon>EMP_PROFILE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FfrmLogincs.resx">
+      <DependentUpon>FfrmLogincs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form14.resx">
+      <DependentUpon>Form14.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form3.resx">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HOME2.resx">
+      <DependentUpon>HOME2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="home3.resx">
+      <DependentUpon>home3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HomePage.resx">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="print.resx">
+      <DependentUpon>print.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="REPORTEMP.resx">
+      <DependentUpon>REPORTEMP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SalaryFrm.resx">
+      <DependentUpon>SalaryFrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SalaryPart1.resx">
+      <DependentUpon>SalaryPart1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SALARYvIEW.resx">
+      <DependentUpon>SALARYvIEW.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SALARY_CAL.resx">
+      <DependentUpon>SALARY_CAL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SEND-MEG.resx">
+      <DependentUpon>SEND-MEG.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SLIP.resx">
+      <DependentUpon>SLIP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="user login.resx">
+      <DependentUpon>user login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USERHOME.resx">
+      <DependentUpon>USERHOME.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="USERVIEW.resx">
+      <DependentUpon>USERVIEW.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="viewAttendance.resx">
+      <DependentUpon>viewAttendance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="viewEmp.resx">
+      <DependentUpon>viewEmp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VIEWSALARY.resx">
+      <DependentUpon>VIEWSALARY.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ap.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>6</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Office">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>99</VersionMajor>
+      <VersionMinor>1</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images %281%29.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bittuSign.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="b73e574b-e5b0-4e51-8902-1da2de58fa84.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="images.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-1134455791-1024x1024.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Payroll-Systems.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-959093486-612x612.jpg" />
+    <None Include="Resources\Payroll-Systems1.jpg" />
+    <None Include="Resources\Payroll-Systems2.jpg" />
+    <None Include="Resources\Payroll-AdobeStock_97534163.jpg" />
+    <None Include="Resources\1000_F_285238615_EkyyCQMQZCMzgBZGcKzw1k4819kT6bBB.jpg" />
+    <None Include="Resources\BLUE BACKGROUND.jpg" />
+    <None Include="Resources\download.png" />
+    <None Include="Resources\download %281%29.png" />
+    <None Include="Resources\blue-return-button-png-01.png" />
+    <None Include="Resources\1000_F_285238615_EkyyCQMQZCMzgBZGcKzw1k4819kT6bBB1.jpg" />
+    <None Include="Resources\BLUE BACKGROUND1.jpg" />
+    <None Include="Resources\240_F_396750421_ecrJesahFmH2vEOxTkVI0Y6Kk0mrwuOQ.jpg" />
+    <None Include="Resources\BLUE BACKGROUND2.jpg" />
+    <None Include="Resources\1000_F_285238615_EkyyCQMQZCMzgBZGcKzw1k4819kT6bBB2.jpg" />
+    <None Include="Resources\Payroll-Systems3.jpg" />
+    <None Include="Resources\images %285%29.jpg" />
+    <None Include="Resources\blue-return-button-png-02.png" />
+    <None Include="Resources\blue-return-button-png-03.png" />
+    <None Include="Resources\images %281%29.jpg" />
+    <None Include="Resources\download.jpg" />
+    <None Include="Resources\download %282%29.png" />
+    <None Include="Resources\Background-color-black.jpg" />
+    <None Include="Resources\Payroll-Management1.jpg" />
+    <None Include="Resources\039ce816e9af97f70b5ccaacc57fa5ea.jpg" />
+    <None Include="Resources\images %286%29.jpg" />
+    <None Include="Resources\images %281%291.jpeg" />
+    <Content Include="RuntimeTextTemplate1.tt">
+      <Generator>TextTemplatingFilePreprocessor</Generator>
+      <LastGenOutput>RuntimeTextTemplate1.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
